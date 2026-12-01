@@ -1,0 +1,56 @@
+# Jefferson Irorodje
+
+**MSc Cybersecurity (Inview Edinburgh Napier University) | Network Defense, Ethical Hacking & IoT Security | Cisco CyberOps Associate**
+
+📍 Based in Central Scotland, UK  
+🎓 MSc in Cybersecurity — Edinburgh Napier University (In Progress)  
+🎓 BSc in Information Security — Northern Arctic Federal University (NArFU)  
+🔗 [LinkedIn](https://www.linkedin.com/in/jefferson-irorodje)
+
+---
+
+### About Me
+
+I am a cybersecurity specialist and technical instructor focused on network defense, intrusion prevention, ethical hacking, and Internet of Things (IoT) device security. Alongside my postgraduate studies at Edinburgh Napier University, I bring hands-on experience designing security labs, training over 350 personnel in operational cybersecurity, and developing full-stack PHP web applications.
+
+- 🔭 **Current Focus:** Inline Intrusion Prevention Systems (Snort IPS), IoT firmware/device-level security assessments, and simulated enterprise network defense in GNS3.
+- 🛡️ **Core Interests:** Security Operations (SOC), Vulnerability Assessment, Network Traffic Analysis, and Secure Web Architecture.
+- 👨‍🏫 **Background:** Former ICT Instructor & Cybersecurity Specialist (military training environment) and Technical Instructor at SOUTECH Ventures.
+
+---
+
+### Technical Stack & Security Tooling
+
+| Domain | Tools & Technologies |
+| :--- | :--- |
+| **Network Defense & Monitoring** | Snort (Inline IPS), Wireshark, GNS3, Cisco Packet Tracer |
+| **Offensive Security & Testing** | Kali Linux, Burp Suite, Bettercap, Wifite, Nmap |
+| **Virtualization & OS** | Linux (Ubuntu / Kali), Windows Server / Windows 11 Pro, VirtualBox |
+| **Web Development** | PHP, HTML5, CSS3, Bootstrap, SQL |
+
+---
+
+### Certifications
+
+- **Cisco Certified CyberOps Associate**
+- **Cisco Ethical Hacking**
+- **Cisco Internet of Things (IoT) & IT Essentials**
+- **Cisco Packet Tracer**
+- **ViPNet System Administrator**
+- **IP Telephony Certification (Intuit)**
+
+---
+
+### Featured Lab & Project Repositories *(Template — Pin These Once Uploaded)*
+
+- **[`snort-inline-ips-lab`](https://github.com/jefferson-irorodje)** — Configuration guide, custom detection rules, and PCAP verification notes for deploying Snort as an inline Intrusion Prevention System on Linux.
+- **[`gns3-enterprise-network-defense`](https://github.com/jefferson-irorodje)** — Multi-subnet virtual network topology demonstrating firewall segmentation, traffic inspection, and routing troubleshooting.
+- **[`iot-device-security-checklist`](https://github.com/jefferson-irorodje)** — Practical methodology for assessing firmware, network communication, and authentication surfaces on consumer and industrial IoT devices.
+- **[`secure-php-booking-architecture`](https://github.com/jefferson-irorodje)** — Sanitized architectural patterns for session handling, input validation, and payment workflow integration in PHP web applications.
+
+---
+
+### Connect
+
+- **LinkedIn:** [linkedin.com/in/jefferson-irorodje](https://www.linkedin.com/in/jefferson-irorodje)
+- **Focus Areas:** UK Security Operations (SOC), Information Security Analysis, Penetration Testing & Technical Consulting
